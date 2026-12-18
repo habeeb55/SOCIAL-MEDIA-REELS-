@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="theme-color" content="#082c25">
+<meta name="description" content="Social Media Reels: The New Instrument of Shaytan. An Islamic reminder by Yahyah Habeeb Oladimeji, Young Salafy.">
+
+<title>Social Media Reels | Young Salafy</title>
+
+<style>
+:root {
+    --green: #082c25;
+    --green2: #104638;
+    --gold: #d6b46a;
+    --cream: #f8f6ef;
+    --white: #ffffff;
+    --text: #26332e;
+    --muted: #718078;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.85;
+}
+
+/* READING PROGRESS */
+
+.progress-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    z-index: 1000;
+    background: transparent;
+}
+
+.progress-bar {
+    height: 4px;
+    width: 0%;
+    background: var(--gold);
+}
+
+/* NAVIGATION */
+
+nav {
+    background: var(--green);
+    color: white;
+    padding: 16px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: var(--gold);
+}
+
+.nav-label {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #dce7df;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 520px;
+    background:
+      radial-gradient(circle at 50% 40%,
+      rgba(214,180,106,.13), transparent 45%),
+      linear-gradient(135deg, #082c25, #104638);
+    color: white;
+    text-align: center;
+    padding: 100px 20px 85px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "۞";
+    position: absolute;
+    font-size: 350px;
+    color: rgba(255,255,255,.035);
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 850px;
+    margin: auto;
+}
+
+.eyebrow {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 12px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 8vw, 76px);
+    line-height: 1.12;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h2 {
+    color: var(--gold);
+    font-size: clamp(17px, 3vw, 27px);
+    font-weight: normal;
+    letter-spacing: 3px;
+    margin-bottom: 28px;
+}
+
+.hero-line {
+    width: 75px;
+    height: 2px;
+    background: var(--gold);
+    margin: 25px auto;
+}
+
+.hero-description {
+    max-width: 600px;
+    margin: auto;
+    color: #d7e3dc;
+    font-size: 16px;
+}
+
+.author {
+    margin-top: 35px;
+    color: var(--gold);
+    font-size: 15px;
+}
+
+.author span {
+    display: block;
+    color: #e4eee8;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+/* INTRODUCTION CARD */
+
+.intro-card {
+    max-width: 850px;
+    margin: -40px auto 55px;
+    position: relative;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 15px 45px rgba(0,0,0,.08);
+    border-top: 4px solid var(--gold);
+}
+
+.intro-card p {
+    font-size: 17px;
+    text-align: center;
+}
+
+/* ARTICLE LAYOUT */
+
+.article-container {
+    max-width: 850px;
+    margin: auto;
+    padding: 0 22px 70px;
+}
+
+.article-section {
+    background: white;
+    padding: 35px;
+    margin-bottom: 28px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.035);
+}
+
+.section-number {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.article-section h2 {
+    color: var(--green);
+    font-size: clamp(23px, 4vw, 30px);
+    line-height: 1.35;
+    margin: 8px 0 22px;
+}
+
+.article-section p {
+    margin-bottom: 18px;
+    font-size: 16px;
+}
+
+.article-section ul {
+    padding-left: 23px;
+    margin: 15px 0 20px;
+}
+
+.article-section li {
+    margin-bottom: 10px;
+    padding-left: 5px;
+}
+
+.article-section li::marker {
+    color: var(--gold);
+}
+
+/* VERSE AND HADITH CARDS */
+
+.quote-card {
+    background: #f4f1e7;
+    border-left: 4px solid var(--gold);
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 5px;
+}
+
+.quote-card p {
+    color: var(--green);
+    font-size: 19px;
+    font-style: italic;
+    margin-bottom: 12px;
+}
+
+.reference {
+    display: block;
+    color: #8b713a;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: .5px;
+}
+
+/* SPECIAL WARNING */
+
+.warning {
+    background: var(--green);
+    color: white;
+    padding: 35px;
+    border-radius: 12px;
+    margin: 35px 0;
+    text-align: center;
+}
+
+.warning h2 {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.warning p {
+    font-size: 19px;
+}
+
+/* FINAL REMINDER */
+
+.final-reminder {
+    background: linear-gradient(135deg, #082c25, #104638);
+    color: white;
+    text-align: center;
+    padding: 45px 30px;
+    border-radius: 12px;
+    margin: 35px 0;
+}
+
+.final-reminder h2 {
+    color: var(--gold);
+    margin-bottom: 20px;
+}
+
+.final-reminder p {
+    font-size: 18px;
+}
+
+/* AUTHOR BOX */
+
+.author-box {
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 1px solid #ddd6c5;
+    border-bottom: 1px solid #ddd6c5;
+    margin-top: 40px;
+}
+
+.author-box h3 {
+    color: var(--green);
+    font-size: 22px;
+}
+
+.author-box p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.author-box strong {
+    color: #9b7c3d;
+}
+
+/* SHARE BUTTON */
+
+.share-area {
+    text-align: center;
+    padding: 35px 10px;
+}
+
+.share-btn {
+    border: none;
+    background: var(--green);
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.share-btn:hover {
+    background: var(--green2);
+    transform: translateY(-2px);
+}
+
+/* FOOTER */
+
+footer {
+    background: #061e19;
+    color: #c8d5ce;
+    text-align: center;
+    padding: 35px 20px;
+    font-size: 13px;
+}
+
+footer strong {
+    color: var(--gold);
+}
+
+/* BACK TO TOP */
+
+.top-btn {
+    position: fixed;
+    bottom: 22px;
+    right: 20px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: var(--gold);
+    color: var(--green);
+    font-size: 20px;
+    cursor: pointer;
+    display: none;
+    z-index: 100;
+}
+
+/* MOBILE */
+
+@media(max-width: 600px) {
+
+    nav {
+        padding: 14px 18px;
+    }
+
+    .brand {
+        font-size: 16px;
+    }
+
+    .hero {
+        padding: 85px 18px 75px;
+        min-height: 470px;
+    }
+
+    .intro-card {
+        margin: -30px 15px 35px;
+        padding: 25px 20px;
+    }
+
+    .article-section {
+        padding: 25px 20px;
+        margin-bottom: 20px;
+    }
+
+    .article-section p {
+        font-size: 15.5px;
+    }
+
+    .quote-card {
+        padding: 20px;
+    }
+
+    .warning,
+    .final-reminder {
+        padding: 30px 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+</div>
+
+<nav>
+    <div class="brand">YOUNG SALAFY</div>
+    <div class="nav-label">ISLAMIC REMINDER</div>
+</nav>
+
+<header class="hero">
+
+    <div class="hero-content">
+
+        <div class="eyebrow">A Reminder to Every Muslim</div>
+
+        <h1>SOCIAL MEDIA REELS</h1>
+
+        <h2>THE NEW INSTRUMENT OF SHAYTAN</h2>
+
+        <div class="hero-line"></div>
+
+        <p class="hero-description">
+            A serious reminder about excessive entertainment,
+            heedlessness, wasted time and our relationship with ALLAH.
+        </p>
+
+        <div class="author">
+            Yahyah Habeeb Oladimeji
+            <span>YOUNG SALAFY</span>
+        </div>
+
+    </div>
+
+</header>
+
+<div class="intro-card">
+    <p>
+        This article is a warning and a reminder to myself
+        and every Muslim. Let us examine how much of our
+        precious time we surrender to endless scrolling.
+    </p>
+</div>
+
+<main class="article-container">
+
+<!-- SECTION 1 -->
+
+<section class="article-section">
+
+<div class="section-number">01 — INTRODUCTION</div>
+
+<h2>JUST ONE VIDEO</h2>
+
+<p>
+How many times have we picked up our phones intending to watch
+just one video, only to discover that we have spent several
+minutes, thirty minutes, an hour, or even longer scrolling
+through social media reels?
+</p>
+
+<p>
+We open Facebook, Instagram, TikTok, or another social media
+platform with a particular intention. Sometimes, we want to
+watch an Islamic reminder, listen to a Qur'an recitation,
+learn something beneficial, or simply check what is happening
+around us.
+</p>
+
+<p>
+But after watching one video, another appears. Then another.
+Before we realise it, we have entered an endless cycle of
+scrolling.
+</p>
+
+<p>
+We continue watching, laughing, listening and entertaining
+ourselves, often without considering how much time has passed
+or what we are exposing our hearts and ears to.
+</p>
+
+<p>
+Dear Muslim, have you ever stopped to ask yourself what these
+endless reels are doing to your relationship with ALLAH?
+</p>
+
+<p>
+Have you considered what you are sacrificing for a few seconds
+of entertainment?
+</p>
+
+<p>
+This article is a warning and a reminder to myself and every Muslim.
+</p>
+
+</section>
+
+<!-- SECTION 2 -->
+
+<section class="article-section">
+
+<div class="section-number">02 — THE PROBLEM</div>
+
+<h2>THE ENDLESS SCROLLING TRAP</h2>
+
+<p>
+One of the major problems with social media reels is that
+there is seemingly no natural stopping point.
+</p>
+
+<p>
+A video ends, and another immediately appears. We keep
+scrolling because there is always something new to watch.
+</p>
+
+<p>
+Sometimes, we don't even have a particular reason for
+continuing. We simply keep moving from one video to another.
+</p>
+
+<p>
+We may tell ourselves: "Just one more video."
+</p>
+
+<p>
+But that one video becomes another, and another, until
+we lose control of the time we intended to spend.
+</p>
+
+<p>
+The danger is not limited to the videos themselves.
+It is also the habit of repeatedly giving our attention
+to entertainment without considering whether it is benefiting us.
+</p>
+
+<div class="quote-card">
+    <p>
+        "By time, indeed mankind is in loss, except for those
+        who have believed and done righteous deeds and advised
+        each other to truth and advised each other to patience."
+    </p>
+    <span class="reference">SURAH AL-ASR (103:1–3)</span>
+</div>
+
+<p>
+Time is a blessing. Every moment that passes is a part of our
+lives that we will never recover.
+</p>
+
+<p>
+How unfortunate it would be to spend so much of that blessing
+watching endless videos while neglecting opportunities to
+remember ALLAH, acquire beneficial knowledge and perform
+righteous deeds.
+</p>
+
+</section>
+
+<!-- SECTION 3 -->
+
+<section class="article-section">
+
+<div class="section-number">03 — THE CONTRADICTION</div>
+
+<h2>WHEN WE LISTEN TO WHAT WE OTHERWISE AVOID</h2>
+
+<p>
+This is another matter that deserves serious reflection.
+</p>
+
+<p>
+Some Muslims deliberately avoid musical instruments. They do
+not keep such music on their phones, they do not intentionally
+listen to it, and some may cover their ears when they encounter
+it in public.
+</p>
+
+<p>
+Yet these same Muslims may spend considerable time scrolling
+through social media reels containing music and musical instruments.
+</p>
+
+<p><strong>Why the contradiction?</strong></p>
+
+<p>
+Something we deliberately avoid in one situation may become
+something we repeatedly expose ourselves to through our phones.
+</p>
+
+<p>
+Our phones are close to us. We carry them everywhere. We can
+spend hours watching reels without even considering what is
+playing in the background.
+</p>
+
+<p>
+We must examine this habit honestly.
+</p>
+
+<p>
+For Muslims who follow the scholarly position prohibiting
+musical instruments, this inconsistency deserves particular
+attention. Matters of music have been discussed by scholars,
+and religious claims should be presented with proper evidence
+rather than assumptions.
+</p>
+
+<p>
+The important question is this: Are we being consistent with
+the religious principles we claim to uphold, or are we allowing
+entertainment to make us careless?
+</p>
+
+</section>
+
+<!-- SECTION 4 -->
+
+<section class="article-section">
+
+<div class="section-number">04 — THE DISTRACTION</div>
+
+<h2>THE ISLAMIC VIDEO THAT LEADS TO SOMETHING ELSE</h2>
+
+<p>
+Imagine a Muslim who opens TikTok, Facebook or Instagram to
+watch an Islamic reminder.
+</p>
+
+<p>
+They watch a Qur'an recitation or a beneficial lecture.
+They appreciate the message and perhaps even share it.
+</p>
+
+<p>
+But instead of leaving the application, they continue scrolling.
+</p>
+
+<p>
+The next video is comedy. The one after that contains music.
+Another contains inappropriate behaviour or content that
+does not benefit them.
+</p>
+
+<p>
+They continue watching.
+</p>
+
+<p>
+Eventually, they find themselves consuming content they never
+intended to watch when they first opened the application.
+</p>
+
+<p>
+This is one of the dangers of endless scrolling: the content
+we initially seek may not be the content we eventually consume.
+</p>
+
+<p>
+We should not assume that because we entered an application
+for a beneficial purpose, everything that follows will also
+be beneficial.
+</p>
+
+<p>
+A Muslim must learn to exercise control over their attention.
+</p>
+
+<p>
+Do not allow an Islamic reminder to become the beginning of
+hours of unnecessary entertainment.
+</p>
+
+<p>
+Watch what benefits you, take the reminder, and leave when
+you have achieved your purpose.
+</p>
+
+</section>
+
+<!-- SECTION 5 -->
+
+<section class="article-section">
+
+<div class="section-number">05 — THE HIDDEN RESULT</div>
+
+<h2>WHEN OUR IBADAH BEGINS TO DECLINE</h2>
+
+<p>
+This may be one of the most overlooked consequences of
+excessive social media entertainment.
+</p>
+
+<p>
+Sometimes, we wonder why our enthusiasm for acts of worship
+has reduced.
+</p>
+
+<p>
+We still observe our five daily prayers. We may not be
+deliberately engaging in obvious sins. We try to avoid
+backbiting and other prohibited actions.
+</p>
+
+<p>Yet something seems different.</p>
+
+<ul>
+    <li>Our Qur'an recitation has reduced.</li>
+    <li>Our daily adhkar are becoming inconsistent.</li>
+    <li>Our enthusiasm for voluntary prayers has declined.</li>
+    <li>We spend less time seeking beneficial knowledge.</li>
+    <li>We may struggle to find time for activities that
+    previously brought us closer to ALLAH.</li>
+</ul>
+
+<p>
+And sometimes, we fail to examine how much time we have
+surrendered to social media reels.
+</p>
+
+<p>
+Consider this:
+</p>
+
+<p>
+You could spend a considerable part of the night laughing
+at videos alone with your phone.
+</p>
+
+<p>
+You keep scrolling, watching one funny video after another.
+You are entertained, but the night is passing.
+</p>
+
+<p>
+Then you wake up the following day and wonder why you have
+struggled to maintain the worship you once enjoyed.
+</p>
+
+<p>
+We must be careful not to attribute every decline in worship
+to social media. There are many possible reasons for changes
+in our spiritual condition.
+</p>
+
+<p>
+However, excessive entertainment can crowd out the time,
+attention and energy that should be available for beneficial
+activities.
+</p>
+
+<p>
+It can make us increasingly comfortable with entertainment
+while making acts of worship feel more difficult to maintain.
+</p>
+
+<div class="quote-card">
+    <p>
+        "And do not be like those who forgot ALLAH,
+        so He made them forget themselves. Those are the
+        defiantly disobedient."
+    </p>
+    <span class="reference">SURAH AL-HASHR (59:19)</span>
+</div>
+
+<p>
+This verse is a serious reminder about the consequences
+of forgetting ALLAH.
+</p>
+
+<p>
+Dear Muslim, examine your relationship with your phone.
+</p>
+
+<p>
+Could your excessive scrolling be contributing to your
+spiritual distraction?
+</p>
+
+<p>
+Could you be giving entertainment more time than you give
+the remembrance of your Creator?
+</p>
+
+<p>These are questions we must honestly ask ourselves.</p>
+
+</section>
+
+<!-- SECTION 6 -->
+
+<section class="article-section">
+
+<div class="section-number">06 — THE OUTCOME</div>
+
+<h2>WHAT ARE WE GRADUALLY LOSING?</h2>
+
+<p>
+When excessive scrolling becomes a habit, its consequences
+can extend beyond the time we waste.
+</p>
+
+<p>We may gradually lose:</p>
+
+<ul>
+    <li>Valuable hours that could have been spent on
+    beneficial activities.</li>
+
+    <li>Opportunities to read and reflect upon the Qur'an.</li>
+
+    <li>Consistency in voluntary acts of worship.</li>
+
+    <li>Concentration and attentiveness.</li>
+
+    <li>Time that could have been spent acquiring
+    beneficial knowledge.</li>
+
+    <li>Opportunities to assist our families and fellow Muslims.</li>
+
+    <li>Awareness of how quickly our lives are passing.</li>
+</ul>
+
+<p>
+The Prophet Muhammad ﷺ said:
+</p>
+
+<div class="quote-card">
+    <p>
+        "There are two blessings which many people waste:
+        health and free time."
+    </p>
+    <span class="reference">SAHIH AL-BUKHARI 6412</span>
+</div>
+
+<p>Think about this hadith.</p>
+
+<p>
+We often recognise the value of our health and free time
+only when we no longer have them in abundance.
+</p>
+
+<p>
+Yet while we have the opportunity, we sometimes spend our
+free time on endless entertainment.
+</p>
+
+<p>How much Qur'an could we have read?</p>
+
+<p>How much beneficial knowledge could we have acquired?</p>
+
+<p>How many times could we have remembered ALLAH?</p>
+
+<p>
+How many opportunities to do good have passed while we
+were scrolling?
+</p>
+
+<p>
+We should not wait until our time becomes limited before
+we recognise its value.
+</p>
+
+</section>
+
+<!-- SECTION 7 -->
+
+<section class="article-section">
+
+<div class="section-number">07 — THE WAY OUT</div>
+
+<h2>HOW CAN WE TAKE CONTROL?</h2>
+
+<p>
+The solution is not necessarily to abandon every social
+media platform.
+</p>
+
+<p>
+Social media can be used for beneficial purposes. Islamic
+reminders, lectures, educational materials and useful
+information can reach people through these platforms.
+</p>
+
+<p>
+However, we must learn to control our usage rather than
+allow our usage to control us.
+</p>
+
+<p><strong>Here are some recommendations:</strong></p>
+
+<p><strong>1. Recognise when you are spending too much time scrolling.</strong></p>
+
+<p>
+Do not deceive yourself. If you opened an application for
+a few minutes but have spent an unreasonable amount of time
+watching reels, acknowledge it.
+</p>
+
+<p><strong>2. Stop immediately when you notice yourself being drawn in.</strong></p>
+
+<p>
+Do not keep negotiating with yourself.
+You do not need to finish every video. You do not need to
+see what comes next. Close the application and move on.
+</p>
+
+<p><strong>3. Avoid unnecessary exposure to harmful content.</strong></p>
+
+<p>
+Unfollow accounts that regularly expose you to content
+that conflicts with your Islamic values. Use the available
+controls to reduce unwanted recommendations.
+</p>
+
+<p><strong>4. Set boundaries for social media.</strong></p>
+
+<p>
+Avoid opening reels without a specific purpose. Consider
+setting daily time limits and keeping your phone away during
+periods reserved for worship and important responsibilities.
+</p>
+
+<p><strong>5. Replace excessive scrolling with beneficial activities.</strong></p>
+
+<p>
+Read the Qur'an, make dhikr, seek Islamic knowledge, read
+beneficial books or help someone.
+</p>
+
+<p>
+Do not merely remove an unhelpful habit; replace it with
+something better.
+</p>
+
+<p><strong>6. Protect your private time.</strong></p>
+
+<p>
+Be particularly careful about spending unnecessary hours
+alone with your phone late at night.
+</p>
+
+<p>
+Remember that the absence of human observers does not mean
+that our actions are unknown to ALLAH.
+</p>
+
+<p><strong>7. Return to ALLAH whenever you notice yourself becoming distracted.</strong></p>
+
+<p>
+If you find yourself returning to excessive scrolling,
+do not surrender to the habit.
+</p>
+
+<p>
+Make istighfar, correct your actions and continue striving
+to improve.
+</p>
+
+<p>
+The ability to recognise a problem and take steps to correct
+it is important.
+</p>
+
+</section>
+
+<!-- SECTION 8 -->
+
+<section class="article-section">
+
+<div class="section-number">08 — FINAL WARNING</div>
+
+<h2>A FINAL WARNING TO MY FELLOW MUSLIMS</h2>
+
+<p>Dear Muslim brothers and sisters,</p>
+
+<p>
+Do not allow entertainment to become the dominant activity
+of your life.
+</p>
+
+<p>
+Do not allow a few seconds of amusement to consume hours
+that could have been used for something beneficial.
+</p>
+
+<p>
+Do not become so occupied with watching other people's
+lives that you neglect your own responsibilities.
+</p>
+
+<p>
+Do not let your phone become the reason you struggle to
+maintain the remembrance of ALLAH.
+</p>
+
+<p>
+We should remember that not everything that makes us laugh
+benefits us, and not everything that entertains us deserves
+our attention.
+</p>
+
+<p>
+There is a difference between enjoying permissible
+entertainment and allowing entertainment to dominate our time.
+</p>
+
+<p>
+Our lives are passing. Our days are numbered. Every moment
+is an opportunity to do something beneficial.
+</p>
+
+<div class="quote-card">
+    <p>
+        "And I did not create the jinn and mankind
+        except to worship Me."
+    </p>
+    <span class="reference">SURAH ADH-DHARIYAT (51:56)</span>
+</div>
+
+<p>Let us reflect on our purpose.</p>
+
+<p>
+Let us protect our Salah, value our time, increase our
+remembrance of ALLAH and strive to maintain consistency
+in righteous deeds.
+</p>
+
+<p>
+If you open social media to watch an Islamic reminder,
+take the benefit and leave when you have achieved your purpose.
+</p>
+
+<p>If you notice yourself scrolling endlessly, stop.</p>
+
+<p>
+If you discover that your entertainment is taking you away
+from beneficial activities, make a change.
+</p>
+
+<p>
+And if you have already lost considerable time to this habit,
+do not despair. Begin correcting it today.
+</p>
+
+</section>
+
+<div class="final-reminder">
+
+<h2>A FINAL REMINDER</h2>
+
+<p>
+Your phone should be a tool in your hands, not something
+that controls your time, attention and relationship with ALLAH.
+</p>
+
+<br>
+
+<p>
+May ALLAH guide us, forgive our shortcomings, protect our
+hearts from heedlessness, bless our time and make us among
+those who remember Him frequently.
+</p>
+
+<br>
+
+<p><strong>Ameen.</strong></p>
+
+</div>
+
+<!-- AUTHOR -->
+
+<div class="author-box">
+
+<h3>YAHYAH HABEEB OLADEMEJI</h3>
+
+<p><strong>YOUNG SALAFY</strong></p>
+
+<br>
+
+<p>
+An Islamic awareness reminder written for the benefit
+of Muslims, encouraging reflection, self-accountability
+and the proper use of time.
+</p>
+
+<br>
+
+<p>
+"This article is a reminder to myself first,
+and then to every Muslim who reads it."
+</p>
+
+</div>
+
+<!-- SHARE -->
+
+<div class="share-area">
+
+<button class="share-btn" onclick="shareArticle()">
+↗ Share This Reminder
+</button>
+
+<p style="margin-top:15px;color:#718078;font-size:13px;">
+Share beneficial knowledge with others.
+</p>
+
+</div>
+
+</main>
+
+<footer>
+
+<p>© 2026 <strong>YOUNG SALAFY</strong></p>
+
+<p>May ALLAH make this reminder beneficial.</p>
+
+</footer>
+
+<button class="top-btn" id="topBtn" onclick="goTop()">
+↑
+</button>
+
+<script>
+
+// READING PROGRESS
+
+window.addEventListener("scroll", function() {
+
+    let scrollTop = document.documentElement.scrollTop;
+
+    let height = document.documentElement.scrollHeight -
+                 document.documentElement.clientHeight;
+
+    let progress = (scrollTop / height) * 100;
+
+    document.getElementById("progressBar").style.width =
+        progress + "%";
+
+    let topBtn = document.getElementById("topBtn");
+
+    if (scrollTop > 400) {
+        topBtn.style.display = "block";
+    } else {
+        topBtn.style.display = "none";
+    }
+
+});
+
+// BACK TO TOP
+
+function goTop() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+// SHARE ARTICLE
+
+async function shareArticle() {
+
+    const shareData = {
+        title: "Social Media Reels: The New Instrument of Shaytan",
+        text: "An Islamic reminder by Yahyah Habeeb Oladimeji | Young Salafy",
+        url: window.location.href
+    };
+
+    if (navigator.share) {
+
+        try {
+            await navigator.share(shareData);
+        } catch (error) {
+            console.log("Sharing cancelled.");
+        }
+
+    } else {
+
+        try {
+            await navigator.clipboard.writeText(window.location.href);
+            alert("Article link copied!");
+        } catch (error) {
+            alert("Copy this page address to share the article.");
+        }
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
